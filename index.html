@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="es">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Julián García · Multimedia Producer · Technology · Artificial Intelligence. Desarrollo web, aplicaciones, 3D, diseño, video y audio.">
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Julián García · Multimedia Producer. Desarrollo web, aplicaciones, experiencias 3D, diseño gráfico, video y audio con tecnología e inteligencia artificial.">
 <title>Julián García · JG</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -11,8 +11,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Sora:wght@300;400;600&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
-body{margin:0}
-img{max-width:100%}
 /* Layout: a fixed WebGL stage holds the 3D JG logo for the whole visit; content scrolls over it in glass panels. Single dark theme, matching the brand's neon-on-night look. */
 :root{
   --night:#05080f;
@@ -35,6 +33,7 @@ img{max-width:100%}
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
+body{margin:0}img{max-width:100%}
 html{scroll-behavior:smooth}
 body{background:var(--night);color:var(--ink);font:300 16px/1.65 var(--f-body);overflow-x:hidden;-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--night)}
@@ -329,7 +328,7 @@ button.btn{cursor:pointer;font-family:var(--f-body)}
         <a class="btn wa-btn magnet wa" href="https://wa.me/573193209422" data-msg="Hola Julián, vi tu portafolio y tengo algo en mente. ¿Me ayudas a construirlo?"><svg class="ico" aria-hidden="true"><use href="#wa-g"/></svg>Escríbeme por WhatsApp</a>
       </div>
       <div class="stats" aria-label="Accesos rápidos a proyectos">
-        <a class="stat" href="#proyectos" data-go="all"><b>11</b><span>proyectos</span></a>
+        <a class="stat" href="#proyectos" data-go="all"><b>16</b><span>proyectos</span></a>
         <a class="stat" href="#proyectos" data-go="3d"><b>4</b><span>mundos 3D</span></a>
         <a class="stat" href="#proyectos" data-go="app"><b>3</b><span>aplicaciones</span></a>
         <a class="stat" href="#proyectos" data-go="live"><b>3</b><span>eventos y video</span></a>
@@ -584,6 +583,36 @@ const PROJECTS=[
   desc:'Landing del 1er Congreso sobre Familia y Crianza Católica, con cuenta regresiva e inscripción presencial y virtual. Además, una sala para transmitir EN VIVO con un ambiente 100% controlado por el organizador.',
   feats:['Cuenta regresiva al evento','Inscripción presencial','Inscripción virtual','Fecha, hora y lugar a la vista','Sala propia de transmisión','Ambiente 100% controlado por ti'],
   tags:['Desarrollo Web','Eventos','En vivo'],wa:'vi Educar con alma en tu portafolio y quiero una landing para promocionar mi evento y transmitirlo en vivo'},
+ {id:'cancionero',name:'Cancionero JGG',kind:'Aplicación · música católica',cats:['app','web'],glow:'rgba(250,200,80,.45)',
+  img:'cancionero.webp',w:1400,h:661,url:'https://juanitaeditorial.github.io/CANCIONERO/descubre/',cta:'Descubrir el Cancionero',
+  short:'Toca. Canta. Ora dos veces. 203 canciones con acordes en tu celular.',
+  desc:'Un cancionero católico interactivo para ministerios de música: letras con acordes, cambio de tono al instante, letra que baja sola y afinador integrado.',
+  feats:['203 canciones con acordes','31 artistas y autores','Cambia el tono al instante','Letra que baja sola','Afinador integrado','Temas para la Santa Misa'],
+  tags:['Aplicaciones','Audio','Desarrollo Web'],wa:'vi el Cancionero JGG en tu portafolio y quiero una aplicación así'},
+ {id:'feenjuego',name:'Fe en Juego',kind:'Juego · concurso en vivo',cats:['app','live'],glow:'rgba(220,40,60,.45)',
+  img:'feenjuego.webp',w:1400,h:661,url:'https://jgg-ia.github.io/FeEnJUEGO/',cta:'Abrir el telón',
+  short:'El gran concurso bíblico católico, con telón, música y efectos para jugar en la parroquia.',
+  desc:'Un show de preguntas para proyectar en pantalla grande: equipos, ronda de oro, música y efectos. Pon a prueba lo que sabes de la Biblia, el Catecismo, María y los santos.',
+  feats:['137 preguntas','7 categorías','Hasta 4 equipos o individual','Ronda de oro ×2','Música y efectos de show','Pantalla completa'],
+  tags:['Aplicaciones','Juegos','Audio'],wa:'vi Fe en Juego en tu portafolio y quiero un juego así para mi grupo o evento'},
+ {id:'retiroslam',name:'Próximos Retiros',kind:'Agenda de eventos en vivo',cats:['web','live'],glow:'rgba(200,150,80,.45)',
+  img:'retiroslam.webp',w:1400,h:661,url:'https://jgg-ia.github.io/RETIROSLAM/',cta:'Ver próximos eventos',
+  short:'La programación de retiros por país y ciudad, con cuenta regresiva al próximo.',
+  desc:'Se actualiza sola desde una hoja de cálculo: el equipo edita la hoja y la página muestra la agenda al instante, con filtros por país, ciudad y fecha.',
+  feats:['Actualización automática','Cuenta regresiva al próximo','Filtros por país y ciudad','Vista agenda o ciudades','Próximos 30 días','Eventos ya realizados'],
+  tags:['Desarrollo Web','Eventos'],wa:'vi Próximos Retiros en tu portafolio y quiero una agenda así para mis eventos'},
+ {id:'gruposlam',name:'Mapa de Grupos',kind:'Mapa interactivo · eventos',cats:['web','app'],glow:'rgba(60,110,200,.45)',
+  img:'gruposlam.webp',w:1400,h:661,url:'https://jgg-ia.github.io/GRUPOSLAM/',cta:'Abrir el mapa',
+  short:'224 grupos de oración en 16 países sobre un mapa, con el más cercano a un toque.',
+  desc:'Cada grupo aparece en el mapa con su día, hora y lugar. Se filtra por país, día y horario, y cada grupo tiene botón de WhatsApp y cómo llegar.',
+  feats:['Mapa con 224 grupos','Grupos cerca de mí','Filtros por país, día y hora','Vista mapa o lista','WhatsApp de cada grupo','Cómo llegar'],
+  tags:['Desarrollo Web','Mapas','Eventos'],wa:'vi el Mapa de Grupos en tu portafolio y quiero un mapa así para mi organización'},
+ {id:'mifoto',name:'MiFoto',kind:'Aplicación · álbum de eventos',cats:['app','live'],glow:'rgba(200,80,200,.45)',
+  img:'mifoto.webp',w:1400,h:661,url:'https://jgg-ia.github.io/MiFoto/',cta:'Abrir MiFoto',
+  short:'El álbum compartido de tu evento: los invitados escanean el QR y suben sus fotos.',
+  desc:'Para bodas, quinceañeros y eventos: cada invitado entra al álbum con el código QR de su invitación y todas las fotos quedan en un solo lugar.',
+  feats:['Álbum compartido por evento','Acceso por código QR','Sin instalar nada','Fotos de todos los invitados','Nombre del álbum propio','Diseño para celular'],
+  tags:['Aplicaciones','Eventos','Fotografía'],wa:'vi MiFoto en tu portafolio y quiero un álbum compartido para mi evento'},
  {id:'lazostv',name:'LAZOStv',kind:'Plataforma de video y cursos',cats:['web','live'],glow:'rgba(229,57,53,.4)',
   img:'lazostv.webp',w:1400,h:627,url:'https://cursoslazostv.com/',cta:'Visitar sitio',
   short:'La casa digital de Lazos de Amor Mariano: transmisión 24 horas, cursos y tienda.',
@@ -979,5 +1008,4 @@ function frame(){
 requestAnimationFrame(frame);
 })();
 </script>
-
 </html>
