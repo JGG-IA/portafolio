@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Julián García · Multimedia Producer · Technology · Artificial Intelligence. Desarrollo web, aplicaciones, 3D, diseño, video y audio.">
+<meta name="description" content="Julián García · Convierto tu idea en una web, app o experiencia 3D que funciona. Sitios, tiendas, aplicaciones, video y eventos en vivo.">
 <meta charset="utf-8">
 <title>Julián García · JG</title>
 <link rel="icon" type="image/png" href="favicon.png">
@@ -64,7 +64,7 @@ header.scrolled .bar{background:rgba(5,8,15,.72);backdrop-filter:blur(14px);-web
 .hero-text{max-width:560px;display:grid;gap:22px;cursor:auto}
 .eyebrow{font:500 12px/1.4 var(--f-mono);letter-spacing:.22em;text-transform:uppercase;color:var(--cyan);display:flex;align-items:center;gap:10px}
 .eyebrow::before{content:"";width:28px;height:1px;background:currentColor;box-shadow:0 0 8px currentColor}
-h1{font:400 clamp(34px,6.4vw,76px)/1.02 var(--f-display);margin:0;letter-spacing:.02em;text-wrap:balance;
+h1{font:600 clamp(32px,4.6vw,58px)/1.08 var(--f-body);margin:0;letter-spacing:-.02em;text-wrap:balance;
   background:linear-gradient(180deg,#ffffff 0%,#cfe6ff 55%,#7d93b8 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .role{font:400 clamp(13px,1.6vw,17px)/1.4 var(--f-display);letter-spacing:.32em;color:#9fb6d8;margin:0}
 .tags{font:400 12px/1.4 var(--f-mono);letter-spacing:.2em;color:var(--mute);margin:0;text-transform:uppercase}
@@ -196,9 +196,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
 .wa-tip{position:absolute;top:calc(100% + 8px);left:50%;transform:translate(-50%,6px);width:max-content;max-width:220px;padding:10px 14px;border-radius:14px;background:#effff5;color:#063d1d;font:600 13px/1.35 var(--f-body);box-shadow:0 12px 30px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;text-align:left}
 .wa-tip b{color:var(--wa-deep)}
 .wa-orb.corner .wa-tip{top:50%;left:auto;right:calc(100% + 12px);transform:translate(6px,-50%)}
-.wa-orb.wa-on .wa-tip,.wa-orb:hover .wa-tip,.wa-orb:focus-visible .wa-tip{opacity:1;transform:translate(-50%,0)}
-.wa-orb.corner.wa-on .wa-tip,.wa-orb.corner:hover .wa-tip,.wa-orb.corner:focus-visible .wa-tip{transform:translate(0,-50%)}
-.wa-orb:not(.corner):not(.wa-on):not(:focus-visible) .wa-tip{opacity:0}
+.wa-orb.tip .wa-tip,.wa-orb:hover .wa-tip,.wa-orb:focus-visible .wa-tip{opacity:1;transform:translate(-50%,0)}
+.wa-orb.corner.tip .wa-tip,.wa-orb.corner:hover .wa-tip,.wa-orb.corner:focus-visible .wa-tip{transform:translate(0,-50%)}
+.wa-orb:not(.corner):not(.tip):not(:focus-visible) .wa-tip{opacity:0}
 .wa-orb:focus-visible{outline:2px solid var(--wa)}
 
 /* hero quick links */
@@ -235,9 +235,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
 .pstate::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--mute)}
 .pstate.on::before{background:var(--wa);box-shadow:0 0 8px var(--wa)}
 .pbody{display:grid;gap:10px;padding:18px 20px 20px;flex:1;align-content:start;transform:translateZ(20px)}
-.pkind{font:600 11px/1.3 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--violet)}
+.pkind{font:600 12.5px/1.3 var(--f-body);letter-spacing:.01em;color:var(--violet)}
 .pbody h3{font:400 18px/1.25 var(--f-display);letter-spacing:.03em;margin:0;text-wrap:balance}
-.pbody p{margin:0;color:#b3c3dc;font-size:14.5px;line-height:1.55}
+.pbody p{margin:0;color:#b3c3dc;font-size:15px;line-height:1.55}
 .ptags{display:flex;flex-wrap:wrap;gap:6px}
 .ptags span{font:500 10.5px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;border-radius:999px;border:1px solid rgba(53,230,242,.3);color:var(--cyan)}
 .pact{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
@@ -265,10 +265,73 @@ button.btn{cursor:pointer;font-family:var(--f-body)}
 .minfo>p{margin:0;color:#b9c8df}
 .mnav{display:flex;justify-content:space-between;gap:10px;margin-top:8px;padding-top:14px;border-top:1px solid var(--line)}
 
+
+/* hero: who + benefit headline */
+.who{margin:0;font:400 12px/1.5 var(--f-display);letter-spacing:.22em;color:#9fb6d8;text-transform:uppercase}
+.who b{color:var(--ink);font-weight:400}
+h1 em{font-style:normal;background:linear-gradient(100deg,var(--cyan),var(--violet) 60%,var(--magenta));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* who it's for */
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:22px;perspective:1100px}
+.path{position:relative;display:grid;gap:14px;align-content:start;min-width:0;padding:26px;border-radius:22px;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transform-style:preserve-3d;transition:transform .18s ease-out,border-color .3s,box-shadow .3s;overflow:hidden}
+.path:hover{border-color:var(--acc);box-shadow:0 24px 70px -26px var(--acc)}
+.path.emp{--acc:rgba(53,230,242,.6)}.path.fe{--acc:rgba(240,190,90,.65)}
+.path .glare{position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.08),transparent 45%);opacity:0;transition:opacity .3s}
+.path:hover .glare{opacity:1}
+.path .thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;transform:translateZ(30px)}
+.path .thumbs img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line)}
+.path .for{font:600 12.5px/1 var(--f-body);color:var(--acc);filter:brightness(1.4)}
+.path h3{font:400 clamp(19px,2.2vw,24px)/1.25 var(--f-display);letter-spacing:.02em;margin:0;text-wrap:balance}
+.path p{margin:0;color:#b9c8df}
+.path .ctas{margin-top:4px}
+
+/* featured projects */
+.sub-head{scroll-margin-top:90px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 0 18px}
+.sub-head h3{font:400 clamp(18px,2vw,22px)/1.2 var(--f-display);letter-spacing:.03em;margin:0}
+.sub-head span{font-size:14px;color:var(--mute)}
+.featured{display:grid;grid-template-columns:1fr 1fr;gap:22px;perspective:1400px;margin-bottom:64px}
+.fmedia{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:0;background:#0a1020;cursor:pointer;overflow:hidden;border-bottom:1px solid var(--line)}
+.fmedia img,.fmedia video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center}
+.fmedia video{opacity:0;transition:opacity .5s}
+.fcard.playing .fmedia video{opacity:1}
+.fplay{position:absolute;left:12px;bottom:12px;display:inline-flex;align-items:center;gap:7px;font:600 12px/1 var(--f-body);padding:9px 13px;border-radius:999px;background:rgba(5,8,15,.85);border:1px solid var(--line);color:var(--ink);transition:opacity .3s}
+.fplay::before{content:"";width:0;height:0;border-left:8px solid var(--cyan);border-top:5px solid transparent;border-bottom:5px solid transparent}
+.fcard.playing .fplay{opacity:0}
+.fcard .pbody{gap:12px;padding:22px 24px 24px}
+.fcard .pbody h3{font-size:clamp(20px,2.2vw,24px)}
+.pres{color:var(--ink)!important;font-size:15.5px!important;line-height:1.5!important;padding-left:12px;border-left:2px solid var(--cyan)}
+.fcard .pres{font-size:16.5px!important}
+.mres{margin:0;color:var(--ink);font-size:16.5px;padding-left:12px;border-left:2px solid var(--cyan)}
+.swipe{display:none;align-items:center;gap:8px;font:600 12.5px/1 var(--f-body);color:var(--mute);margin:-12px 0 12px}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{position:relative;display:grid;gap:10px;align-content:start;padding:28px 24px;border-radius:20px;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.step .n{font:400 44px/1 var(--f-display);color:transparent;-webkit-text-stroke:1px var(--cyan);text-shadow:0 0 18px rgba(53,230,242,.35)}
+.step h3{font:400 17px/1.3 var(--f-display);letter-spacing:.04em;margin:6px 0 0}
+.step p{margin:0;color:#b3c3dc}
+.step:not(:last-child)::after{content:"";position:absolute;right:-14px;top:50%;width:10px;height:10px;border-top:2px solid var(--cyan);border-right:2px solid var(--cyan);transform:translateY(-50%) rotate(45deg);filter:drop-shadow(0 0 6px var(--cyan))}
+.steps-cta{margin-top:26px}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(28px,5vw,60px);align-items:center}
+.me{display:grid;gap:18px;align-content:start;min-width:0}
+.avatar{width:104px;height:104px;border-radius:50%;border:1px solid rgba(53,230,242,.4);background:radial-gradient(circle at 50% 40%,rgba(53,230,242,.18),rgba(10,18,36,.9) 70%);display:grid;place-items:center;overflow:hidden;box-shadow:0 0 40px -8px rgba(53,230,242,.5)}
+.avatar img{width:78%;height:auto}
+.avatar img.photo{width:100%;height:100%;object-fit:cover}
+.me p{margin:0;color:#c4d3ea}
+.facts{display:flex;flex-wrap:wrap;gap:10px}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:18px;margin-top:48px}
+.quote{margin:0;display:grid;gap:14px;padding:26px;border-radius:20px;background:var(--glass);border:1px solid var(--line)}
+.quote p{margin:0;font-size:16px;color:var(--ink)}
+.quote footer{border:0;background:none;font:600 13px/1.4 var(--f-body);color:var(--mute)}
+
 @media (max-width:900px){
   .mpanel{grid-template-columns:1fr;padding:18px;gap:18px}
   .filters-wrap{border-radius:16px}
   .asks{grid-template-columns:1fr}
+  .paths,.featured,.steps,.about{grid-template-columns:1fr}
+  .step:not(:last-child)::after{right:50%;top:auto;bottom:-13px;transform:translateX(50%) rotate(135deg)}
   .services{grid-template-columns:1fr 1fr}
   .project,.project.flip{grid-template-columns:1fr}
   .project.flip .shot{order:0}
@@ -277,12 +340,21 @@ button.btn{cursor:pointer;font-family:var(--f-body)}
   .frame .inset{right:4px;bottom:-10%}
   .project .shot{margin-bottom:14px}
 }
+@media (max-width:700px){
+  .pgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-left:calc(-1*var(--gut-l));margin-right:calc(-1*var(--gut-r));padding:6px var(--gut-r) 22px var(--gut-l);scroll-padding-left:var(--gut-l);scrollbar-width:none}
+  .pgrid::-webkit-scrollbar{display:none}
+  .pgrid>.pcard{flex:0 0 84%;scroll-snap-align:start}
+  .swipe{display:flex}
+}
 @media (max-width:560px){
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+  .who{font-size:10.5px;letter-spacing:.12em}
+  .stat span{font-size:8.5px;letter-spacing:.06em}
   .links a:not(.keep){display:none}
   .links a.wa-pill span{display:none}
   .links a.wa-pill{padding:9px 10px}
   .services{grid-template-columns:1fr}
-  .stat{padding:8px 12px}
+  .stat{padding:8px 8px}
   .stat b{font-size:18px}
   .feats{grid-template-columns:1fr}
   .feats{grid-template-columns:1fr}
@@ -308,6 +380,8 @@ button.btn{cursor:pointer;font-family:var(--f-body)}
       <div class="links">
         <a href="#proyectos" class="keep">Proyectos</a>
         <a href="#servicios">Servicios</a>
+        <a href="#proceso">Cómo trabajo</a>
+        <a href="#sobre">Sobre mí</a>
         <a href="#hablemos">Contacto</a>
         <a class="wa-pill keep wa" href="https://wa.me/573193209422" data-msg="Hola Julián, vi tu portafolio y quiero hablar contigo."><svg class="ico" aria-hidden="true"><use href="#wa-g"/></svg><span>WhatsApp</span></a>
       </div>
@@ -318,11 +392,9 @@ button.btn{cursor:pointer;font-family:var(--f-body)}
 <main id="inicio">
   <div class="wrap hero" id="hero">
     <div class="hero-text">
-      <span class="eyebrow">Portafolio · JG</span>
-      <h1>JULIÁN GARCÍA</h1>
-      <p class="role">MULTIMEDIA PRODUCER</p>
-      <p class="tags">Technology · Artificial Intelligence</p>
-      <p class="lede">Hago sitios web, aplicaciones, diseño gráfico, video y audio. Uso tecnología e inteligencia artificial para que cada marca se vea, se escuche y funcione mejor.</p>
+      <p class="who"><b>Julián García</b> · Multimedia Producer</p>
+      <h1>Convierto tu idea en una web, app o experiencia 3D <em>que funciona.</em></h1>
+      <p class="lede">Sitios, tiendas, aplicaciones, video y eventos en vivo para empresas, emprendedores, parroquias y ministerios. Con tecnología e inteligencia artificial.</p>
       <div class="ctas">
         <a class="btn primary magnet" href="#proyectos">Ver proyectos →</a>
         <a class="btn wa-btn magnet wa" href="https://wa.me/573193209422" data-msg="Hola Julián, vi tu portafolio y tengo algo en mente. ¿Me ayudas a construirlo?"><svg class="ico" aria-hidden="true"><use href="#wa-g"/></svg>Escríbeme por WhatsApp</a>
@@ -344,16 +416,49 @@ button.btn{cursor:pointer;font-family:var(--f-body)}
     </div>
   </div>
 
+  <section id="paraquien">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">¿Para quién trabajo?</span>
+        <h2>Elige tu camino</h2>
+        <p>Mira los proyectos que se parecen a lo que necesitas.</p>
+      </div>
+      <div class="paths">
+        <article class="path emp tilt">
+          <div class="glare"></div>
+          <div class="thumbs"><img src="ccsanjose.webp" alt="" loading="lazy"><img src="pichincha.webp" alt="" loading="lazy"><img src="mifoto.webp" alt="" loading="lazy"></div>
+          <span class="for">Empresas y emprendedores</span>
+          <h3>Vende más y muestra lo que haces</h3>
+          <p>Tiendas en línea, sitios que venden por WhatsApp, aplicaciones para tu negocio y espacios en 3D para que tus clientes recorran tu proyecto.</p>
+          <div class="ctas"><a class="btn primary sm magnet" href="#proyectos" data-go="emp">Ver <b data-count="emp"></b> proyectos →</a><a class="btn ghost-wa sm magnet wa" href="https://wa.me/573193209422" data-msg="Hola Julián, tengo un negocio y quiero una solución digital para mi empresa."><svg class="ico" aria-hidden="true"><use href="#wa-g"/></svg>Hablemos</a></div>
+        </article>
+        <article class="path fe tilt">
+          <div class="glare"></div>
+          <div class="thumbs"><img src="gruposlam.webp" alt="" loading="lazy"><img src="cancionero.webp" alt="" loading="lazy"><img src="feenjuego.webp" alt="" loading="lazy"></div>
+          <span class="for">Parroquias, ministerios y eventos de fe</span>
+          <h3>Lleva tu comunidad al mundo digital</h3>
+          <p>Agendas de retiros, mapas de grupos, cancioneros, juegos bíblicos, transmisiones en vivo y tiendas católicas.</p>
+          <div class="ctas"><a class="btn primary sm magnet" href="#proyectos" data-go="fe">Ver <b data-count="fe"></b> proyectos →</a><a class="btn ghost-wa sm magnet wa" href="https://wa.me/573193209422" data-msg="Hola Julián, quiero una solución digital para mi parroquia, ministerio o evento."><svg class="ico" aria-hidden="true"><use href="#wa-g"/></svg>Hablemos</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section id="proyectos">
     <div class="wrap">
       <div class="sec-head">
         <span class="eyebrow">Lo que hemos desarrollado</span>
         <h2>Proyectos</h2>
-        <p>Filtra por tipo, entra a ver cada proyecto en vivo o abre su ficha para conocer los detalles.</p>
+        <p>Todo lo que ves aquí está en línea y funcionando. Entra a probarlo o abre su ficha para conocer los detalles.</p>
       </div>
+      <div class="sub-head"><h3>Destacados</h3><span>Así se ven en acción</span></div>
+      <div class="featured" id="featured"></div>
+      <div class="sub-head" id="todos"><h3>Todos los proyectos</h3><span>Filtra por tipo o por público</span></div>
       <div class="filters-wrap">
         <div class="filters" id="filters" role="group" aria-label="Filtrar proyectos">
           <button type="button" class="filt on" data-f="all" aria-pressed="true">Todos <i></i></button>
+          <button type="button" class="filt" data-f="emp" aria-pressed="false">Empresas <i></i></button>
+          <button type="button" class="filt" data-f="fe" aria-pressed="false">Fe y comunidad <i></i></button>
           <button type="button" class="filt" data-f="3d" aria-pressed="false">Mundos 3D <i></i></button>
           <button type="button" class="filt" data-f="app" aria-pressed="false">Aplicaciones <i></i></button>
           <button type="button" class="filt" data-f="web" aria-pressed="false">Sitios y tiendas <i></i></button>
@@ -361,6 +466,7 @@ button.btn{cursor:pointer;font-family:var(--f-body)}
           <button type="button" class="filt" data-f="brand" aria-pressed="false">Diseño y audio <i></i></button>
         </div>
       </div>
+      <p class="swipe" aria-hidden="true">Desliza para ver más →</p>
       <div class="pgrid" id="pgrid"></div>
     </div>
   </section>
@@ -431,6 +537,54 @@ button.btn{cursor:pointer;font-family:var(--f-body)}
     </div>
   </section>
 
+  <section id="proceso">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Cómo trabajo</span>
+        <h2>Tres pasos, sin complicaciones</h2>
+        <p>No necesitas saber de tecnología. Tú pones la idea; yo me encargo del resto.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="n">01</span><h3>Me cuentas tu idea</h3><p>Por WhatsApp y con tus palabras: qué quieres lograr y para quién es.</p></div>
+        <div class="step"><span class="n">02</span><h3>Te muestro una propuesta</h3><p>Te explico qué vamos a construir, cómo se verá y cuánto tiempo toma.</p></div>
+        <div class="step"><span class="n">03</span><h3>Lo construimos y publicamos</h3><p>Lo ves avanzar, lo ajustamos juntos y queda en línea, listo para usar.</p></div>
+      </div>
+      <div class="steps-cta"><a class="btn wa-btn magnet wa" href="https://wa.me/573193209422" data-msg="Hola Julián, quiero contarte mi idea para empezar."><svg class="ico" aria-hidden="true"><use href="#wa-g"/></svg>Empezar por el paso 1</a></div>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="wrap">
+      <div class="about">
+        <div class="me">
+          <span class="eyebrow">Sobre mí</span>
+          <!-- Para usar tu foto: guarda foto.jpg junto a esta página y cambia el img por <img class="photo" src="foto.jpg" alt="Julián García"> -->
+          <div class="avatar"><img src="logo.png" alt="Logo JG"></div>
+          <h2>Hola, soy Julián García</h2>
+          <p>Soy productor multimedia. Programo, diseño, edito video y produzco audio, y uso la inteligencia artificial para hacerlo mejor y más rápido.</p>
+          <p>Por eso puedo llevar tu proyecto completo, desde el logo hasta la aplicación funcionando, con una sola persona que entiende todo el camino.</p>
+          <div class="facts"><a class="stat" href="#proyectos" data-go="all"><b data-count="all"></b><span>proyectos en línea</span></a><a class="stat" href="#servicios"><b>6</b><span>disciplinas</span></a><a class="stat" href="#proyectos" data-go="3d"><b data-count="3d"></b><span>mundos 3D</span></a></div>
+        </div>
+        <div id="video">
+      <div class="video-wrap">
+        <div class="screen" id="screen">
+          <video id="vid" src="jg-intro.mp4" poster="jg-poster.jpg" muted loop playsinline autoplay preload="metadata"></video>
+          <div class="screen-ui">
+            <div class="eq" id="eq" aria-hidden="true"><i style="animation-delay:-.1s"></i><i style="animation-delay:-.5s"></i><i style="animation-delay:-.3s"></i><i style="animation-delay:-.8s"></i><i style="animation-delay:-.2s"></i><i style="animation-delay:-.6s"></i><i style="animation-delay:-.4s"></i></div>
+            <div class="ui-btns">
+              <button type="button" id="playBtn">Pausar</button>
+              <button type="button" id="muteBtn">🔊 Activar sonido</button>
+            </div>
+          </div>
+        </div>
+      </div>
+          <div class="video-note"><span><b>Mi marca:</b> logo, animación y diseño sonoro</span></div>
+        </div>
+      </div>
+      <div class="quotes" id="quotes" hidden></div>
+    </div>
+  </section>
+
   <section id="hablemos">
     <div class="wrap">
       <div class="sec-head">
@@ -461,29 +615,6 @@ button.btn{cursor:pointer;font-family:var(--f-body)}
     </div>
   </section>
 
-  <section id="video">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="eyebrow">Identidad JG · logo en movimiento</span>
-        <h2>El logo en movimiento</h2>
-        <p>La identidad de JG: circuitos, un botón de play y una onda de sonido. Tecnología, video y audio en un solo símbolo, animado con luz y partículas.</p>
-      </div>
-      <div class="video-wrap">
-        <div class="screen" id="screen">
-          <video id="vid" src="jg-intro.mp4" poster="jg-poster.jpg" muted loop playsinline autoplay preload="metadata"></video>
-          <div class="screen-ui">
-            <div class="eq" id="eq" aria-hidden="true"><i style="animation-delay:-.1s"></i><i style="animation-delay:-.5s"></i><i style="animation-delay:-.3s"></i><i style="animation-delay:-.8s"></i><i style="animation-delay:-.2s"></i><i style="animation-delay:-.6s"></i><i style="animation-delay:-.4s"></i></div>
-            <div class="ui-btns">
-              <button type="button" id="playBtn">Pausar</button>
-              <button type="button" id="muteBtn">🔊 Activar sonido</button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="video-note"><span><b>Diseño:</b> logo e identidad</span><span><b>Video:</b> animación del logo</span><span><b>Audio:</b> diseño sonoro</span></div>
-    </div>
-  </section>
-
   <section>
     <div class="wrap">
       <div class="closing">
@@ -511,6 +642,7 @@ button.btn{cursor:pointer;font-family:var(--f-body)}
       <span class="num" id="mNum"></span>
       <h3 id="mTitle"></h3>
       <p class="kind" id="mKind"></p>
+      <p class="mres" id="mRes"></p>
       <p id="mDesc"></p>
       <ul class="feats" id="mFeats"></ul>
       <div class="chips" id="mChips"></div>
@@ -552,99 +684,131 @@ addEventListener('pointermove',e=>{
 
 /* ---------- PROJECTS: data, grid, filters, detail ---------- */
 const PROJECTS=[
- {id:'ccsanjose',name:'Centro Comercial San José',kind:'Centro comercial virtual · 3D',cats:['3d','web'],glow:'rgba(240,180,60,.45)',
+ {id:'ccsanjose',aud:'emp',feat:1,clip:'ccsanjose.mp4',
+  res:'Cada emprendimiento tiene su vitrina y su tienda en un centro comercial que se recorre caminando.',
+  name:'Centro Comercial San José',kind:'Centro comercial virtual · 3D',cats:['3d','web'],glow:'rgba(240,180,60,.45)',
   img:'ccsanjose.webp',w:1400,h:661,url:'https://jgg-ia.github.io/CCSanJose/',cta:'Entrar al centro comercial',
   short:'Tres pisos de emprendimientos alrededor de un gran patio central, para recorrer caminando.',
   desc:'Un centro comercial que se recorre desde el navegador. Cada emprendimiento tiene su vitrina con video y se entra a su tienda con un clic. Ideal para reunir los negocios de una comunidad en un solo lugar.',
   feats:['Tres pisos y patio central','Vitrinas con video','Clic en la tienda abre su sitio','Plaza con fuente y jardines','Camina con W A S D','Cambia de piso con 1, 2 y 3'],
   tags:['3D','Desarrollo Web'],wa:'vi el Centro Comercial San José virtual en tu portafolio y quiero algo así'},
- {id:'libreria',name:'Librería Madre de Dios virtual',kind:'Tienda en 3D · experiencia inmersiva',cats:['3d','web'],glow:'rgba(214,150,90,.45)',
+ {id:'libreria',aud:'fe',feat:1,clip:'libreria.mp4',
+  res:'217 libros en estantes 3D: el cliente camina, toma un libro y lo aparta.',
+  name:'Librería Madre de Dios virtual',kind:'Tienda en 3D · experiencia inmersiva',cats:['3d','web'],glow:'rgba(214,150,90,.45)',
   img:'libreria.webp',w:1400,h:629,url:'https://jgg-ia.github.io/LibreriaMadreDeDios/',cta:'Entrar a la librería',
   short:'Una librería católica que se recorre caminando, con 217 títulos en sus estantes.',
   desc:'Los libros están en sus estantes por categoría: se toman con un clic y se apartan en "Mi pila". Mary, la librera, atiende en el mostrador.',
   feats:['Tienda 3D para caminar','217 títulos por categoría','Buscador por libro o editorial','"Mi pila" para apartar libros','Habla con Mary, la librera','Quién está en la tienda ahora'],
   tags:['3D','Aplicaciones','Personaje'],wa:'vi la Librería Madre de Dios virtual en tu portafolio y quiero una tienda en 3D para mi negocio'},
- {id:'caminos',name:'Caminos del Evangelio',kind:'Aplicación web · 3D',cats:['3d','app'],glow:'rgba(120,190,110,.45)',
+ {id:'caminos',aud:'fe',
+  res:'Los 4 evangelios sobre un mapa 3D de Tierra Santa, con las lecturas del día en audio.',
+  name:'Caminos del Evangelio',kind:'Aplicación web · 3D',cats:['3d','app'],glow:'rgba(120,190,110,.45)',
   img:'caminos.webp',w:1400,h:620,url:'https://jgg-ia.github.io/CaminosDelEvangelio/',cta:'Abrir la aplicación',
   short:'La vida de Jesús sobre un mapa 3D de Tierra Santa, con la Lectio Divina del día.',
   desc:'Cada escena muestra el lugar, la cita bíblica y su narración, junto con las lecturas del día en audio.',
   feats:['Armonía de los 4 evangelios','Mapa 3D navegable 360°','Lecturas del día en audio','Búsqueda por lugar o cita','Itinerario y lugares','Ponte a prueba'],
   tags:['3D','Aplicaciones','Audio'],wa:'vi Caminos del Evangelio en tu portafolio y quiero algo así'},
- {id:'finca',name:'Finca en la lomita',kind:'Render 3D · visualización arquitectónica',cats:['3d'],glow:'rgba(90,170,90,.45)',
+ {id:'finca',aud:'emp',
+  res:'El dueño recorre su casa en 3D, con la luz real del sol, antes de construirla.',
+  name:'Finca en la lomita',kind:'Render 3D · visualización arquitectónica',cats:['3d'],glow:'rgba(90,170,90,.45)',
   img:'finca.webp',w:1400,h:663,url:'https://jgg-ia.github.io/FincaGUARNE/',cta:'Recorrer en 3D',
   short:'Una casa campestre en Guarne, modelada sobre su terreno real antes de construirla.',
   desc:'Se recorre en el navegador desde la vía, desde el deck o piso por piso, con la luz del sol según la fecha y la hora.',
   feats:['Vistas: aérea, vía, deck y sala','Giro 360° y recorrido libre','Curvas de nivel del terreno','Ver cada piso por separado','Luz del sol por fecha y hora','Cuadro de áreas por espacio'],
   tags:['3D','Diseño'],wa:'vi el render 3D de la Finca en la lomita en tu portafolio y quiero ver mi proyecto en 3D antes de construirlo'},
- {id:'educar',name:'Educar con alma',kind:'Landing de evento · transmisión en vivo',cats:['web','live'],glow:'rgba(200,160,70,.45)',
+ {id:'educar',aud:'fe',
+  res:'Un congreso con su página de inscripción y su propia sala para transmitir en vivo.',
+  name:'Educar con alma',kind:'Landing de evento · transmisión en vivo',cats:['web','live'],glow:'rgba(200,160,70,.45)',
   img:'educar.webp',w:1400,h:673,url:'https://jgg-ia.github.io/EducarConALMA/',cta:'Ver la landing',
   url2:'https://jgg-ia.github.io/-ENVIVO-EducarConALMA/',cta2:'Ver la transmisión EN VIVO',
   short:'¿Qué tal una landing page para promocionar tu evento? Y transmítelo EN VIVO en tu propio espacio.',
   desc:'Landing del 1er Congreso sobre Familia y Crianza Católica, con cuenta regresiva e inscripción presencial y virtual. Además, una sala para transmitir EN VIVO con un ambiente 100% controlado por el organizador.',
   feats:['Cuenta regresiva al evento','Inscripción presencial','Inscripción virtual','Fecha, hora y lugar a la vista','Sala propia de transmisión','Ambiente 100% controlado por ti'],
   tags:['Desarrollo Web','Eventos','En vivo'],wa:'vi Educar con alma en tu portafolio y quiero una landing para promocionar mi evento y transmitirlo en vivo'},
- {id:'cancionero',name:'Cancionero JGG',kind:'Aplicación · música católica',cats:['app','web'],glow:'rgba(250,200,80,.45)',
+ {id:'cancionero',aud:'fe',
+  res:'203 canciones con acordes que cambian de tono con un toque, en el celular.',
+  name:'Cancionero JGG',kind:'Aplicación · música católica',cats:['app','web'],glow:'rgba(250,200,80,.45)',
   img:'cancionero.webp',w:1400,h:661,url:'https://juanitaeditorial.github.io/CANCIONERO/descubre/',cta:'Descubrir el Cancionero',
   short:'Toca. Canta. Ora dos veces. 203 canciones con acordes en tu celular.',
   desc:'Un cancionero católico interactivo para ministerios de música: letras con acordes, cambio de tono al instante, letra que baja sola y afinador integrado.',
   feats:['203 canciones con acordes','31 artistas y autores','Cambia el tono al instante','Letra que baja sola','Afinador integrado','Temas para la Santa Misa'],
   tags:['Aplicaciones','Audio','Desarrollo Web'],wa:'vi el Cancionero JGG en tu portafolio y quiero una aplicación así'},
- {id:'feenjuego',name:'Fe en Juego',kind:'Juego · concurso en vivo',cats:['app','live'],glow:'rgba(220,40,60,.45)',
+ {id:'feenjuego',aud:'fe',feat:1,clip:'feenjuego.mp4',
+  res:'137 preguntas para jugar por equipos en pantalla grande, como un show de televisión.',
+  name:'Fe en Juego',kind:'Juego · concurso en vivo',cats:['app','live'],glow:'rgba(220,40,60,.45)',
   img:'feenjuego.webp',w:1400,h:661,url:'https://jgg-ia.github.io/FeEnJUEGO/',cta:'Abrir el telón',
   short:'El gran concurso bíblico católico, con telón, música y efectos para jugar en la parroquia.',
   desc:'Un show de preguntas para proyectar en pantalla grande: equipos, ronda de oro, música y efectos. Pon a prueba lo que sabes de la Biblia, el Catecismo, María y los santos.',
   feats:['137 preguntas','7 categorías','Hasta 4 equipos o individual','Ronda de oro ×2','Música y efectos de show','Pantalla completa'],
   tags:['Aplicaciones','Juegos','Audio'],wa:'vi Fe en Juego en tu portafolio y quiero un juego así para mi grupo o evento'},
- {id:'retiroslam',name:'Próximos Retiros',kind:'Agenda de eventos en vivo',cats:['web','live'],glow:'rgba(200,150,80,.45)',
+ {id:'retiroslam',aud:'fe',
+  res:'El equipo edita una hoja de cálculo y la agenda de retiros se actualiza sola.',
+  name:'Próximos Retiros',kind:'Agenda de eventos en vivo',cats:['web','live'],glow:'rgba(200,150,80,.45)',
   img:'retiroslam.webp',w:1400,h:661,url:'https://jgg-ia.github.io/RETIROSLAM/',cta:'Ver próximos eventos',
   short:'La programación de retiros por país y ciudad, con cuenta regresiva al próximo.',
   desc:'Se actualiza sola desde una hoja de cálculo: el equipo edita la hoja y la página muestra la agenda al instante, con filtros por país, ciudad y fecha.',
   feats:['Actualización automática','Cuenta regresiva al próximo','Filtros por país y ciudad','Vista agenda o ciudades','Próximos 30 días','Eventos ya realizados'],
   tags:['Desarrollo Web','Eventos'],wa:'vi Próximos Retiros en tu portafolio y quiero una agenda así para mis eventos'},
- {id:'gruposlam',name:'Mapa de Grupos',kind:'Mapa interactivo · eventos',cats:['web','app'],glow:'rgba(60,110,200,.45)',
+ {id:'gruposlam',aud:'fe',feat:1,clip:'gruposlam.mp4',
+  res:'224 grupos en 16 países: cada persona encuentra el suyo en un mapa.',
+  name:'Mapa de Grupos',kind:'Mapa interactivo · eventos',cats:['web','app'],glow:'rgba(60,110,200,.45)',
   img:'gruposlam.webp',w:1400,h:661,url:'https://jgg-ia.github.io/GRUPOSLAM/',cta:'Abrir el mapa',
   short:'224 grupos de oración en 16 países sobre un mapa, con el más cercano a un toque.',
   desc:'Cada grupo aparece en el mapa con su día, hora y lugar. Se filtra por país, día y horario, y cada grupo tiene botón de WhatsApp y cómo llegar.',
   feats:['Mapa con 224 grupos','Grupos cerca de mí','Filtros por país, día y hora','Vista mapa o lista','WhatsApp de cada grupo','Cómo llegar'],
   tags:['Desarrollo Web','Mapas','Eventos'],wa:'vi el Mapa de Grupos en tu portafolio y quiero un mapa así para mi organización'},
- {id:'mifoto',name:'MiFoto',kind:'Aplicación · álbum de eventos',cats:['app','live'],glow:'rgba(200,80,200,.45)',
+ {id:'mifoto',aud:'emp',
+  res:'Los invitados escanean un QR y suben sus fotos al álbum del evento, sin instalar nada.',
+  name:'MiFoto',kind:'Aplicación · álbum de eventos',cats:['app','live'],glow:'rgba(200,80,200,.45)',
   img:'mifoto.webp',w:1400,h:661,url:'https://jgg-ia.github.io/MiFoto/',cta:'Abrir MiFoto',
   short:'El álbum compartido de tu evento: los invitados escanean el QR y suben sus fotos.',
   desc:'Para bodas, quinceañeros y eventos: cada invitado entra al álbum con el código QR de su invitación y todas las fotos quedan en un solo lugar.',
   feats:['Álbum compartido por evento','Acceso por código QR','Sin instalar nada','Fotos de todos los invitados','Nombre del álbum propio','Diseño para celular'],
   tags:['Aplicaciones','Eventos','Fotografía'],wa:'vi MiFoto en tu portafolio y quiero un álbum compartido para mi evento'},
- {id:'lazostv',name:'LAZOStv',kind:'Plataforma de video y cursos',cats:['web','live'],glow:'rgba(229,57,53,.4)',
+ {id:'lazostv',aud:'fe',
+  res:'Transmisión 24/7, cursos y tienda reunidos en una sola casa digital.',
+  name:'LAZOStv',kind:'Plataforma de video y cursos',cats:['web','live'],glow:'rgba(229,57,53,.4)',
   img:'lazostv.webp',w:1400,h:627,url:'https://cursoslazostv.com/',cta:'Visitar sitio',
   short:'La casa digital de Lazos de Amor Mariano: transmisión 24 horas, cursos y tienda.',
   desc:'Transmisión en directo las 24 horas, cursos de formación católica, tienda y la liturgia de cada día.',
   feats:['Transmisión en vivo 24/7','Cursos de formación','Tienda en línea','Santo y liturgia del día','Retiros y grupos de oración','Atención por WhatsApp'],
   tags:['Desarrollo Web','Video','Streaming'],wa:'vi LAZOStv en tu portafolio y quiero algo así'},
- {id:'tucancion',name:'tuCANCIÓN',kind:'Sitio web · sistema contable',cats:['web','app','brand'],glow:'rgba(236,120,190,.45)',
+ {id:'tucancion',aud:'emp',
+  res:'Una marca de canciones personalizadas con su sitio web y su propio sistema contable.',
+  name:'tuCANCIÓN',kind:'Sitio web · sistema contable',cats:['web','app','brand'],glow:'rgba(236,120,190,.45)',
   img:'tucancion-hero.webp',w:1400,h:669,url:'https://jgg-ia.github.io/tuCANCION/',cta:'Visitar sitio',
   more:[{img:'tucancion.webp',alt:'Sistema contable de tuCANCIÓN'}],
   short:'Canciones personalizadas que dicen el nombre de quien las recibe. Sitio web y sistema contable.',
   desc:'Canciones originales para cumpleaños, bodas, homenajes y marcas. Hicimos su sitio web y también el sistema contable con el que lleva facturas, cobros e inventario.',
   feats:['Canciones personalizadas','Al Son del Evangelio','Jingles para marcas','Facturas en PDF','Cuentas por cobrar y pagar','Gráfica facturado vs. cobrado'],
   tags:['Desarrollo Web','Aplicaciones','Audio'],wa:'vi tuCANCIÓN en tu portafolio y quiero algo así'},
- {id:'juanita',name:'Juanita Editorial',kind:'Tienda · libros infantiles',cats:['web','brand'],glow:'rgba(255,160,40,.4)',
+ {id:'juanita',aud:'fe',
+  res:'Cada santo tiene su libro para colorear y su canción, con tienda en línea.',
+  name:'Juanita Editorial',kind:'Tienda · libros infantiles',cats:['web','brand'],glow:'rgba(255,160,40,.4)',
   img:'juanita.webp',w:1400,h:625,url:'https://juanitaeditorial.github.io/web/',cta:'Visitar sitio',
   short:'La colección "Coloreando y Cantando": la vida de cada santo en un libro con su canción.',
   desc:'Libros para colorear con su propia canción. Ilustraciones, música y tienda hechas en casa.',
   feats:['Catálogo de la colección','Una canción por cada santo','Personajes ilustrados en 3D','Secciones Colorea, Lee y Crea','Club para familias','Libro físico ilustrado'],
   tags:['Desarrollo Web','Diseño','Audio'],wa:'vi Juanita Editorial en tu portafolio y quiero algo así'},
- {id:'pichincha',name:'Mega Papelería Pichincha',kind:'Tienda en línea',cats:['web','brand'],glow:'rgba(255,199,40,.35)',
+ {id:'pichincha',aud:'emp',
+  res:'Los clientes arman su pedido en la web y lo envían por WhatsApp.',
+  name:'Mega Papelería Pichincha',kind:'Tienda en línea',cats:['web','brand'],glow:'rgba(255,199,40,.35)',
   img:'pichincha.webp',w:1356,h:902,url:'https://megapapeleriapichincha.com/',cta:'Visitar sitio',
   short:'La papelería pasó al mundo digital, con pedidos directos por WhatsApp.',
   desc:'Catálogo por categorías, listas escolares en línea y pedidos por WhatsApp, con un personaje propio que le da cara a la marca.',
   feats:['Catálogo por categorías','Buscador de productos','Carrito y pedido por WhatsApp','Precios para mayoristas','Seguimiento de pedidos','Listas escolares en línea'],
   tags:['Desarrollo Web','Diseño','Ilustración IA'],wa:'vi Mega Papelería Pichincha en tu portafolio y quiero algo así para mi empresa'},
- {id:'arriendos',name:'Mis Arriendos',kind:'Aplicación · gestión de arriendos',cats:['app'],glow:'rgba(139,92,246,.5)',
+ {id:'arriendos',aud:'emp',
+  res:'Contratos, pagos y recibos de varios inmuebles, con avisos antes de cada vencimiento.',
+  name:'Mis Arriendos',kind:'Aplicación · gestión de arriendos',cats:['app'],glow:'rgba(139,92,246,.5)',
   img:'arriendos.webp',w:1400,h:665,state:'Uso privado',
   short:'Contratos, pagos, recibos y gastos de varios apartamentos en un solo panel.',
   desc:'Administra inmuebles en arriendo con avisos de cada pago por vencer y de los contratos que terminan pronto. Los datos de los arrendatarios están difuminados en la imagen.',
   feats:['Contratos y plantilla de cláusulas','Pagos y recibos imprimibles','Cartera pendiente por inmueble','Control de gastos','Aviso de preaviso a 2 meses','Respaldo y modo claro/oscuro'],
   tags:['Aplicaciones','Diseño UI'],wa:'vi la aplicación Mis Arriendos en tu portafolio y quiero algo así para administrar mis inmuebles'},
- {id:'jg',name:'Identidad JG',kind:'Logo · animación · sonido',cats:['brand','live'],glow:'rgba(160,123,255,.5)',
+ {id:'jg',aud:'emp',
+  res:'Un logo que se ve, se mueve y suena: es el mismo que gira en esta página.',
+  name:'Identidad JG',kind:'Logo · animación · sonido',cats:['brand','live'],glow:'rgba(160,123,255,.5)',
   img:'jg-poster.jpg',w:640,h:360,state:'Video',local:'#video',cta:'Ver el video',
   short:'Mi propia marca: circuitos, un botón de play y una onda de sonido en un solo símbolo.',
   desc:'Diseño del logo, animación con luz y partículas, y diseño sonoro. Es el mismo logo que gira en 3D en esta página.',
@@ -655,48 +819,79 @@ const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const waHref=m=>'https://wa.me/'+WA_NUM+'?text='+encodeURIComponent('Hola Julián, '+m+'.');
 const host=u=>u?u.replace(/^https?:\/\//,'').replace(/\/$/,''):'';
 const pgridEl=document.getElementById('pgrid');
-pgridEl.innerHTML=PROJECTS.map((p,i)=>{
-  const state=p.state||'En línea', on=!p.state;
-  const visit=p.url?`<a class="btn primary sm magnet" href="${p.url}" target="_blank" rel="noopener">${esc(p.cta)} ↗</a>`:p.local?`<a class="btn primary sm magnet" href="${p.local}">${esc(p.cta)} ↓</a>`:'';
-  return `<article class="pcard tilt" data-i="${i}" data-cats="${p.cats.join(' ')}" style="--pglow:${p.glow}">
+const match=(p,f)=>f==='all'||p.cats.includes(f)||p.aud===f;
+const visitBtn=(p,cls)=>p.url?`<a class="btn primary sm magnet" href="${p.url}" target="_blank" rel="noopener">${esc(p.cta)} ↗</a>`:p.local?`<a class="btn primary sm magnet" href="${p.local}">${esc(p.cta)} ↓</a>`:'';
+pgridEl.innerHTML=PROJECTS.map((p,i)=>`<article class="pcard tilt" data-i="${i}" style="--pglow:${p.glow}">
     <div class="glare"></div>
     <button type="button" class="pthumb" data-open="${i}" aria-label="Ver detalles de ${esc(p.name)}">
       <img src="${p.img}" alt="${esc(p.name)}" loading="lazy" width="${p.w}" height="${p.h}">
-      <span class="pstate${on?' on':''}">${esc(state)}</span><span class="peek">Ver detalles</span>
+      ${p.state?`<span class="pstate">${esc(p.state)}</span>`:''}<span class="peek">Ver detalles</span>
     </button>
     <div class="pbody">
       <span class="pkind">${esc(p.kind)}</span>
       <h3>${esc(p.name)}</h3>
-      <p>${esc(p.short)}</p>
-      <div class="ptags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>
-      <div class="pact">${visit}<button type="button" class="btn sm magnet" data-open="${i}">Detalles</button></div>
+      <p class="pres">${esc(p.res)}</p>
+      <div class="ptags">${p.tags.slice(0,2).map(t=>`<span>${esc(t)}</span>`).join('')}</div>
+      <div class="pact">${visitBtn(p)}<button type="button" class="btn sm magnet" data-open="${i}">Detalles</button></div>
     </div>
-  </article>`;}).join('');
+  </article>`).join('');
+const featEl=document.getElementById('featured');
+featEl.innerHTML=PROJECTS.map((p,i)=>p.feat?`<article class="pcard fcard tilt" style="--pglow:${p.glow}">
+    <div class="glare"></div>
+    <button type="button" class="fmedia" data-open="${i}" aria-label="Ver detalles de ${esc(p.name)}">
+      <img src="${p.img}" alt="${esc(p.name)}" loading="lazy">
+      <video src="${p.clip}" muted loop playsinline preload="none" aria-hidden="true"></video>
+      <span class="fplay">En acción</span>
+    </button>
+    <div class="pbody">
+      <span class="pkind">${esc(p.kind)}</span>
+      <h3>${esc(p.name)}</h3>
+      <p class="pres">${esc(p.res)}</p>
+      <p>${esc(p.short)}</p>
+      <div class="pact">${visitBtn(p)}<button type="button" class="btn sm magnet" data-open="${i}">Detalles</button><a class="btn ghost-wa sm" href="${waHref(p.wa)}" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa-g"/></svg>Quiero algo así</a></div>
+    </div>
+  </article>`:'').join('');
+// featured clips play while on screen
+const fcards=[...featEl.children];
+if(!reduce&&'IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{const c=e.target,v=c.querySelector('video');
+    if(e.isIntersecting){v.play().then(()=>c.classList.add('playing')).catch(()=>{});} else {v.pause();c.classList.remove('playing');}}),{threshold:.55});
+  fcards.forEach(c=>io.observe(c));
+}
+// testimonials: add {text:'...',name:'...',role:'...'} entries to show the section
+const TESTIMONIOS=[];
+const qEl=document.getElementById('quotes');
+if(TESTIMONIOS.length){qEl.innerHTML=TESTIMONIOS.map(t=>`<blockquote class="quote"><p>“${esc(t.text)}”</p><footer>${esc(t.name)}${t.role?' · '+esc(t.role):''}</footer></blockquote>`).join('');qEl.hidden=false;}
 
-// hero quick links show real counts
-document.querySelectorAll('.stat[data-go]').forEach(a=>{const f=a.dataset.go;a.querySelector('b').textContent=f==='all'?PROJECTS.length:PROJECTS.filter(p=>p.cats.includes(f)).length;});
-// filters
+// real counts everywhere
+const countOf=f=>f==='all'?PROJECTS.length:PROJECTS.filter(p=>match(p,f)).length;
+document.querySelectorAll('.stat[data-go]').forEach(a=>{const b=a.querySelector('b'); if(!b.dataset.count) b.textContent=countOf(a.dataset.go);});
+document.querySelectorAll('[data-count]').forEach(b=>b.textContent=countOf(b.dataset.count));
+// filters ("Todos" leaves the featured ones above)
 const filtBtns=[...document.querySelectorAll('.filt')], pcards=[...pgridEl.children];
-filtBtns.forEach(b=>{const f=b.dataset.f; b.querySelector('i').textContent=f==='all'?PROJECTS.length:PROJECTS.filter(p=>p.cats.includes(f)).length;});
+filtBtns.forEach(b=>{const f=b.dataset.f; b.querySelector('i').textContent=f==='all'?PROJECTS.filter(p=>!p.feat).length:countOf(f);});
 let curF='all';
-function setFilter(f){
+function setFilter(f,quiet){
   curF=f;
   filtBtns.forEach(b=>{const on=b.dataset.f===f;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
   let k=0;
-  pcards.forEach(c=>{const show=f==='all'||c.dataset.cats.split(' ').includes(f); c.hidden=!show;
-    c.classList.remove('enter'); if(show&&!reduce){void c.offsetWidth; c.style.animationDelay=(k++*55)+'ms'; c.classList.add('enter');}});
-  const btn=filtBtns.find(b=>b.dataset.f===f); btn&&btn.scrollIntoView({block:'nearest',inline:'center'});
+  pcards.forEach(c=>{const p=PROJECTS[+c.dataset.i]; const show=f==='all'?!p.feat:match(p,f); c.hidden=!show;
+    c.classList.remove('enter'); if(show&&!reduce&&!quiet){void c.offsetWidth; c.style.animationDelay=(k++*55)+'ms'; c.classList.add('enter');}});
+  pgridEl.scrollLeft=0;
+  if(!quiet){const btn=filtBtns.find(b=>b.dataset.f===f); btn&&btn.parentElement.parentElement.scrollTo({left:btn.offsetLeft-40,behavior:reduce?'auto':'smooth'});}
 }
+setFilter('all',true);
 filtBtns.forEach(b=>b.addEventListener('click',()=>setFilter(b.dataset.f)));
 document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{
   e.preventDefault(); setFilter(a.dataset.go);
-  document.getElementById('proyectos').scrollIntoView({behavior:reduce?'auto':'smooth'});
+  const el=document.getElementById(a.dataset.go==='all'?'proyectos':'todos');
+  el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
 }));
 
 // detail
 const modal=document.getElementById('modal'), mImg=document.getElementById('mImg'), mThumbs=document.getElementById('mThumbs');
 let curI=0, lastFocus=null;
-function visible(){return PROJECTS.map((p,i)=>i).filter(i=>curF==='all'||PROJECTS[i].cats.includes(curF));}
+function visible(){return PROJECTS.map((p,i)=>i).filter(i=>match(PROJECTS[i],curF));}
 function openP(i){
   const p=PROJECTS[i]; curI=i;
   if(modal.hidden){lastFocus=document.activeElement;}
@@ -711,6 +906,7 @@ function openP(i){
   document.getElementById('mNum').textContent=`PROYECTO ${String(pos+1).padStart(2,'0')} DE ${String(list.length).padStart(2,'0')}`;
   document.getElementById('mTitle').textContent=p.name;
   document.getElementById('mKind').textContent=p.kind;
+  document.getElementById('mRes').textContent=p.res;
   document.getElementById('mDesc').textContent=p.short+' '+p.desc;
   document.getElementById('mFeats').innerHTML=p.feats.map(t=>`<li>${esc(t)}</li>`).join('');
   document.getElementById('mChips').innerHTML=p.tags.map(t=>`<span class="chip">${esc(t)}</span>`).join('');
@@ -727,7 +923,7 @@ function openP(i){
 }
 function closeP(){ if(modal.hidden)return; modal.hidden=true; document.documentElement.style.overflow=''; lastFocus&&lastFocus.focus&&lastFocus.focus({preventScroll:true}); }
 function step(d){const list=visible(); let k=list.indexOf(curI); k=(k+d+list.length)%list.length; openP(list[k]);}
-pgridEl.addEventListener('click',e=>{const b=e.target.closest('[data-open]'); if(b) openP(+b.dataset.open);});
+[pgridEl,featEl].forEach(el=>el.addEventListener('click',e=>{const b=e.target.closest('[data-open]'); if(b) openP(+b.dataset.open);}));
 modal.addEventListener('click',e=>{if(e.target.closest('[data-close]')) closeP();});
 document.getElementById('mPrev').onclick=()=>step(-1);
 document.getElementById('mNext').onclick=()=>step(1);
@@ -739,7 +935,7 @@ addEventListener('keydown',e=>{ if(modal.hidden)return;
 
 /* ---------- 3D tilt on cards & frames ---------- */
 document.querySelectorAll('.tilt,.tilt3d').forEach(el=>{
-  const max=el.classList.contains('pcard')?6:el.classList.contains('tilt')?12:9;
+  const max=el.classList.contains('pcard')||el.classList.contains('path')?6:el.classList.contains('tilt')?12:9;
   el.addEventListener('pointermove',e=>{
     if(e.pointerType!=='mouse')return;
     const r=el.getBoundingClientRect(), px=(e.clientX-r.left)/r.width, py=(e.clientY-r.top)/r.height;
@@ -756,7 +952,7 @@ document.querySelectorAll('.magnet').forEach(b=>{
 });
 
 /* scroll-linked 3D for frames, cards and the video screen */
-const frames=[...document.querySelectorAll('.tilt3d')], cards=[...document.querySelectorAll('.svc,.ask,.pcard')], screen=document.getElementById('screen');
+const frames=[...document.querySelectorAll('.tilt3d')], cards=[...document.querySelectorAll('.svc,.ask,.pcard,.path')], screen=document.getElementById('screen');
 function scrollFx(){
   const vh=innerHeight;
   frames.forEach((f,i)=>{
@@ -769,7 +965,7 @@ function scrollFx(){
   cards.forEach(cd=>{
     const r=cd.getBoundingClientRect(); const k=Math.max(-1,Math.min(1,(r.top+r.height/2-vh/2)/vh));
     if(cd.hidden||cd.classList.contains('enter')&&cd.getAnimations&&cd.getAnimations().some(a=>a.playState==='running'))return;
-    cd.style.transform=`rotateX(${(reduce?0:k*(cd.classList.contains('pcard')?5:10))+ +(cd.dataset.hy||0)}deg) rotateY(${+(cd.dataset.hx||0)}deg) translateZ(0)`;
+    cd.style.transform=`rotateX(${(reduce?0:k*(cd.classList.contains('pcard')||cd.classList.contains('path')?5:10))+ +(cd.dataset.hy||0)}deg) rotateY(${+(cd.dataset.hx||0)}deg) translateZ(0)`;
   });
   if(screen){const r=screen.getBoundingClientRect(); const k=Math.max(-1,Math.min(1,(r.top+r.height/2-vh/2)/vh));
     screen.style.transform=reduce?'':`rotateX(${k*22}deg) scale(${1-Math.abs(k)*.08})`;}
@@ -927,6 +1123,7 @@ addEventListener('resize',resize); resize();
 /* --- loop --- */
 const clock=new THREE.Clock(); let auto=0;
 const lerp=(a,b,t)=>a+(b-a)*t, ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+let lastWa=false, tipCount=0;
 function frame(){
   const dt=Math.min(clock.getDelta(),.05), t=clock.elapsedTime, sp=reduce?.25:1;
   mouse.x+= (mouse.tx-mouse.x)*.06; mouse.y+=(mouse.ty-mouse.y)*.06;
@@ -992,6 +1189,8 @@ function frame(){
   orb.style.width=orb.style.height=(rad*2)+'px';
   orb.style.transform=`translate(${sx-rad}px,${sy-rad}px)`;
   orb.classList.toggle('wa-on',waMode); orb.classList.toggle('corner',p>.6); orb.classList.toggle('badge-on',badgeOn);
+  if(waMode&&!lastWa&&p>.6&&tipCount<2){tipCount++; orb.classList.add('tip'); setTimeout(()=>orb.classList.remove('tip'),3800);}
+  lastWa=waMode;
   if(badgeOn){
     const side=Math.round(2*BADGE_HALF*logo.scale.x*innerHeight/(2*halfH));
     if(side!==badgeSide){ badgeSide=side; badgeR.setSize(side,side,false); badgeCanvas.style.width=badgeCanvas.style.height=side+'px'; }
