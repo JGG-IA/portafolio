@@ -765,6 +765,30 @@ const PROJECTS=[
   desc:'Para bodas, quinceañeros y eventos: cada invitado entra al álbum con el código QR de su invitación y todas las fotos quedan en un solo lugar.',
   feats:['Álbum compartido por evento','Acceso por código QR','Sin instalar nada','Fotos de todos los invitados','Nombre del álbum propio','Diseño para celular'],
   tags:['Aplicaciones','Eventos','Fotografía'],wa:'vi MiFoto en tu portafolio y quiero un álbum compartido para mi evento'},
+ {id:'consagracion',aud:'fe',
+  res:'33 días con 33 lecciones en video y 10 oraciones, gratis y paso a paso.',
+  name:'Consagración a Jesús por María',kind:'Aplicación · camino espiritual de 33 días',cats:['app','web'],glow:'rgba(240,200,90,.45)',
+  img:'consagracion.webp',w:1400,h:661,url:'https://jgg-ia.github.io/consagracion-33-dias/',cta:'Comenzar la consagración',
+  short:'El método de San Luis María Grignion de Montfort, día por día, en el celular.',
+  desc:'Acompaña a cada persona durante los 33 días de preparación, en 4 etapas, con una lección en video por día, prácticas y las oraciones del consagrado. Todo el proceso es gratuito.',
+  feats:['33 días de preparación','4 etapas','33 lecciones en video','10 oraciones del consagrado','Prácticas para cada día','Sección "Mi camino"'],
+  tags:['Aplicaciones','Video','Desarrollo Web'],wa:'vi la Consagración de 33 días en tu portafolio y quiero una aplicación así para mi comunidad'},
+ {id:'alejandra',aud:'emp',
+  res:'Una ingeniera muestra sus servicios siguiendo el recorrido del agua, con vistas en 3D.',
+  name:'Alejandra Roldán · Ingeniería Hídrica',kind:'Sitio profesional · 3D',cats:['web','3d'],glow:'rgba(40,200,190,.45)',
+  img:'alejandra.webp',w:1400,h:661,url:'https://jgg-ia.github.io/AlejandraRoldan/',cta:'Visitar sitio',
+  short:'"Ingeniería que entiende el agua": la presentación de una ingeniera civil especialista en hidrología.',
+  desc:'El sitio recorre el camino del agua, de la lluvia a la obra construida, y presenta cada servicio técnico con su propia vista en 3D. Empieza con una animación del logo y lluvia que cae sobre la página.',
+  feats:['Animación del logo al entrar','Lluvia animada en la portada','Recorrido del agua en 5 etapas','Servicios con vista en 3D','Sectores atendidos','Contacto directo'],
+  tags:['Desarrollo Web','3D','Animación'],wa:'vi el sitio de Alejandra Roldán en tu portafolio y quiero un sitio profesional así'},
+ {id:'fredyossa',aud:['emp','fe'],
+  res:'Una sola página que lleva a sus dos proyectos: la empresa ICTUS y su apostolado digital.',
+  name:'Fredy Ossa',kind:'Sitio personal · marca personal',cats:['web','brand'],glow:'rgba(60,90,200,.45)',
+  img:'fredyossa.webp',w:1400,h:661,url:'https://jgg-ia.github.io/FREDYOSSA/',cta:'Visitar sitio',
+  short:'Familia, fe y trabajo: la marca personal de un empresario y formador.',
+  desc:'Presenta a Fredy y abre dos caminos con un mismo propósito: ICTUS, su empresa de formación humana, empresarial y laboral, y Espiritualidad del Trabajo, su apostolado digital. La foto familiar está difuminada en la imagen.',
+  feats:['Presentación personal','Dos caminos: empresa y apostolado','Entrada a ICTUS','Entrada a Espiritualidad del Trabajo','Redes sociales','Acceso para alumnos'],
+  tags:['Desarrollo Web','Marca personal'],wa:'vi el sitio de Fredy Ossa en tu portafolio y quiero una página así para mi marca personal'},
  {id:'lazostv',aud:'fe',
   res:'Transmisión 24/7, cursos y tienda reunidos en una sola casa digital.',
   name:'LAZOStv',kind:'Plataforma de video y cursos',cats:['web','live'],glow:'rgba(229,57,53,.4)',
@@ -819,7 +843,7 @@ const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const waHref=m=>'https://wa.me/'+WA_NUM+'?text='+encodeURIComponent('Hola Julián, '+m+'.');
 const host=u=>u?u.replace(/^https?:\/\//,'').replace(/\/$/,''):'';
 const pgridEl=document.getElementById('pgrid');
-const match=(p,f)=>f==='all'||p.cats.includes(f)||p.aud===f;
+const match=(p,f)=>f==='all'||p.cats.includes(f)||[].concat(p.aud).includes(f);
 const visitBtn=(p,cls)=>p.url?`<a class="btn primary sm magnet" href="${p.url}" target="_blank" rel="noopener">${esc(p.cta)} ↗</a>`:p.local?`<a class="btn primary sm magnet" href="${p.local}">${esc(p.cta)} ↓</a>`:'';
 pgridEl.innerHTML=PROJECTS.map((p,i)=>`<article class="pcard tilt" data-i="${i}" style="--pglow:${p.glow}">
     <div class="glare"></div>
